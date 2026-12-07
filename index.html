@@ -1,152 +1,165 @@
 <!DOCTYPE html>
 <!--
-  ╔══════════════════════════════════════════════════════════════════╗
-  ║  PORTAFOLIO · Francisco Javier Lozada Archundia                    ║
-  ║  Cómo personalizar (busca los comentarios "EDITAR"):               ║
-  ║   1) PROYECTOS  → pega la URL real de cada dashboard en href="#"   ║
-  ║   2) CAPTURAS   → reemplaza cada <div class="shot">…</div> por      ║
-  ║                    <img class="shot" src="img/archivo.png" alt=""> ║
-  ║   3) GALERÍA    → reemplaza los <div class="tile">…</div> por <img> ║
-  ║   4) CV / LINKS → revisa los href del hero y del footer            ║
-  ║  Sube este archivo como index.html a tu repo de GitHub Pages.      ║
-  ╚══════════════════════════════════════════════════════════════════╝
--->
-<!--
-  ╔══════════════════════════════════════════════════════════════════╗
-  ║  PORTAFOLIO · Francisco Javier Lozada Archundia                    ║
-  ║                                                                    ║
-  ║  CÓMO FUNCIONAN LAS IMÁGENES (¡ya no editas el código!):           ║
-  ║   · Cada espacio ya apunta a un archivo en la carpeta img/         ║
-  ║   · Sube tu imagen a img/ con EXACTAMENTE ese nombre y aparece.    ║
-  ║   · Si el archivo no existe aún, se muestra un recuadro elegante.  ║
-  ║                                                                    ║
-  ║  Nombres de archivo que el sitio espera (carpeta img/):            ║
-  ║   Proyectos: census.png · sniim.png · comtrade.png                 ║
-  ║   Galería:   fanchart.png · ridgeline.png · balanza.png            ║
-  ║              kde.png · sst.png · mip.png                           ║
-  ║                                                                    ║
-  ║  OTROS AJUSTES (busca "EDITAR"):                                   ║
-  ║   · URLs de los dashboards (href="#")                              ║
-  ║   · Archivo del CV en PDF · usuario de GitHub                      ║
-  ╚══════════════════════════════════════════════════════════════════╝
+  PORTAFOLIO · Francisco Javier Lozada Archundia
+  ─────────────────────────────────────────────
+  · Textos bilingües: cada elemento traducible lleva data-es y data-en.
+  · Imágenes: viven en img/. Para añadir una visualización, copia un
+    bloque <figure class="viz">…</figure> dentro de la galería.
+  · Enlaces pendientes: busca "EDITAR" (dashboards sin URL pública).
 -->
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Francisco J. Lozada Archundia — Economista · Analista de datos</title>
-<meta name="description" content="Economista (Colmex · UACh) especializado en sector externo, pronóstico macroeconómico y análisis de datos con R y Python.">
+<meta name="description" content="Economista (Colmex · UACh), Subdirector de Sector Externo en SHCP. Pronóstico macroeconómico, cuenta corriente y análisis de datos con R y Python.">
+<meta name="author" content="Francisco Javier Lozada Archundia">
+<meta name="theme-color" content="#eef3ec">
+<link rel="canonical" href="https://flozada97.github.io/CV_Lozada_Archundia_FJ/">
+<!-- Vista previa al compartir en LinkedIn, WhatsApp, etc. -->
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Francisco J. Lozada Archundia — Economista · Analista de datos">
+<meta property="og:description" content="Sector externo, pronóstico macroeconómico y datos que se vuelven decisiones.">
+<meta property="og:url" content="https://flozada97.github.io/CV_Lozada_Archundia_FJ/">
+<meta property="og:image" content="https://flozada97.github.io/CV_Lozada_Archundia_FJ/img/G3_proximo_12m.png">
+<meta property="og:locale" content="es_MX">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%2312261c'/%3E%3Cpath d='M8 46 C18 44 22 32 30 34 S40 22 56 14' fill='none' stroke='%23f08a6c' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Person",
+  "name":"Francisco Javier Lozada Archundia",
+  "jobTitle":"Subdirector de Sector Externo",
+  "worksFor":{"@type":"GovernmentOrganization","name":"Secretaría de Hacienda y Crédito Público"},
+  "alumniOf":[{"@type":"CollegeOrUniversity","name":"El Colegio de México"},{"@type":"CollegeOrUniversity","name":"Universidad Autónoma Chapingo"}],
+  "email":"mailto:flozadaarchundia@gmail.com",
+  "url":"https://flozada97.github.io/CV_Lozada_Archundia_FJ/",
+  "sameAs":["https://linkedin.com/in/fjlozarch","https://github.com/flozada97"]
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Spline+Sans:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
+  /* Paleta "Milimétrico": papel de cálculo verde pálido y lápiz rojo de corrector */
   :root{
-    --paper:#f2ede2;
-    --paper-2:#eae3d4;
-    --ink:#1b1915;
-    --ink-soft:#4d473d;
-    --ink-faint:#857c6c;
-    --rust:#a8472a;
-    --rust-deep:#8a3a22;
-    --line:#cdc4b0;
-    --shadow:18px 18px 0 rgba(27,25,21,.06);
+    --paper:#eef3ec;
+    --paper-2:#e2ebdf;
+    --ink:#10231a;
+    --ink-soft:#33463b;
+    --ink-faint:#4f6357;
+    --rust:#c0391f;            /* acento: lápiz rojo */
+    --rust-deep:#9c2c16;
+    --line:#b9cfc0;
+    --grid-major:rgba(46,125,90,.16);
+    --grid-minor:rgba(46,125,90,.07);
+    --nav-bg:rgba(238,243,236,.9);
+    --chart-bg:#fff;
+    --foot-bg:#12261c;
+    --foot-fg:#eef3ec;
+    --foot-accent:#f08a6c;
+    --foot-link:#cfe0d4;
+    --foot-dim:#8fae9b;
+    --shadow:14px 14px 0 rgba(192,57,31,.10);
     --serif:"Fraunces",Georgia,serif;
     --sans:"Spline Sans",system-ui,sans-serif;
     --mono:"Spline Sans Mono",ui-monospace,monospace;
   }
   *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
+  html{scroll-behavior:smooth;scroll-padding-top:80px}
   body{
-    background:var(--paper);
-    color:var(--ink);
-    font-family:var(--sans);
-    line-height:1.6;
-    -webkit-font-smoothing:antialiased;
-    overflow-x:hidden;
-  }
-  body::before{
-    content:"";position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.4;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
+    background-color:var(--paper);color:var(--ink);font-family:var(--sans);
+    line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+    /* cuadrícula milimétrica: líneas finas cada 24px, gruesas cada 120px */
+    background-image:
+      linear-gradient(var(--grid-major) 1px,transparent 1px),
+      linear-gradient(90deg,var(--grid-major) 1px,transparent 1px),
+      linear-gradient(var(--grid-minor) 1px,transparent 1px),
+      linear-gradient(90deg,var(--grid-minor) 1px,transparent 1px);
+    background-size:120px 120px,120px 120px,24px 24px,24px 24px;
   }
   .wrap{max-width:1120px;margin:0 auto;padding:0 28px;position:relative;z-index:2}
   a{color:inherit}
   ::selection{background:var(--rust);color:var(--paper)}
+  :focus-visible{outline:2px solid var(--rust);outline-offset:3px;border-radius:2px}
+  .skip{position:absolute;left:12px;top:-60px;z-index:200;background:var(--ink);color:var(--paper);padding:10px 16px;text-decoration:none;font-size:.85rem}
+  .skip:focus{top:12px}
 
   /* ── NAV ─────────────────────────────────────────────── */
-  nav{
-    position:sticky;top:0;z-index:50;
-    background:rgba(242,237,226,.82);backdrop-filter:blur(10px);
-    border-bottom:1px solid var(--line);
-  }
-  .nav-in{display:flex;align-items:center;justify-content:space-between;height:64px}
-  .brand{font-family:var(--serif);font-weight:600;font-size:1.05rem;letter-spacing:.01em}
+  nav{position:sticky;top:0;z-index:50;background:var(--nav-bg);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;height:64px;gap:18px}
+  .brand{font-family:var(--serif);font-weight:600;font-size:1.05rem;letter-spacing:.01em;text-decoration:none;white-space:nowrap}
   .brand b{color:var(--rust)}
-  .nav-links{display:flex;gap:26px;align-items:center}
-  .nav-links a{font-size:.82rem;text-decoration:none;color:var(--ink-soft);transition:color .2s}
-  .nav-links a:hover{color:var(--rust)}
-  .lang{
-    font-family:var(--mono);font-size:.72rem;border:1px solid var(--line);
-    background:transparent;color:var(--ink-soft);padding:5px 9px;border-radius:2px;
-    cursor:pointer;letter-spacing:.06em;transition:all .2s
-  }
+  .nav-links{display:flex;gap:24px;align-items:center}
+  .nav-links a{font-size:.82rem;text-decoration:none;color:var(--ink-soft);transition:color .2s;white-space:nowrap}
+  .nav-links a:hover,.nav-links a.active{color:var(--rust)}
+  .lang{font-family:var(--mono);font-size:.72rem;border:1px solid var(--line);background:transparent;color:var(--ink-soft);padding:6px 10px;border-radius:2px;cursor:pointer;letter-spacing:.06em;transition:all .2s}
   .lang:hover{border-color:var(--rust);color:var(--rust)}
-  @media(max-width:720px){.nav-links a:not(.lang-wrap a){display:none}}
+  @media(max-width:760px){
+    .nav-in{height:auto;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
+    .nav-links{order:3;width:100%;gap:18px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+    .nav-links::-webkit-scrollbar{display:none}
+    .lang{order:2}
+  }
 
   /* ── HERO ────────────────────────────────────────────── */
-  header{padding:78px 0 64px;position:relative}
-  .kicker{
-    font-family:var(--mono);font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;
-    color:var(--rust);margin-bottom:24px;display:flex;align-items:center;gap:12px
-  }
-  .kicker::before{content:"";width:34px;height:1px;background:var(--rust)}
-  h1.display{
-    font-family:var(--serif);font-weight:500;
-    font-size:clamp(3.1rem,9vw,6.6rem);line-height:.96;letter-spacing:-.02em;
-    margin-bottom:30px
-  }
+  header{padding:78px 0 56px;position:relative}
+  .kicker{font-family:var(--mono);font-size:.74rem;letter-spacing:.22em;text-transform:uppercase;color:var(--rust);margin-bottom:24px;display:flex;align-items:center;gap:12px}
+  .kicker::before{content:"";width:34px;height:1px;background:var(--rust);flex:none}
+  h1.display{font-family:var(--serif);font-weight:500;font-size:clamp(3.1rem,9vw,6.6rem);line-height:.96;letter-spacing:-.02em;margin-bottom:30px}
   h1.display em{font-style:italic;color:var(--rust)}
-  .lede{
-    font-size:clamp(1.05rem,2.2vw,1.32rem);max-width:600px;color:var(--ink-soft);
-    margin-bottom:34px
-  }
-  .who{
-    font-family:var(--mono);font-size:.82rem;color:var(--ink-faint);
-    border-left:2px solid var(--rust);padding-left:14px;margin-bottom:38px;line-height:1.5
-  }
+  .lede{font-size:clamp(1.05rem,2.2vw,1.32rem);max-width:600px;color:var(--ink-soft);margin-bottom:30px}
+  .who{border-left:2px solid var(--rust);padding-left:14px;margin-bottom:36px;line-height:1.5;max-width:720px}
+  .who strong{display:block;font-family:var(--serif);font-weight:600;font-size:1.15rem;color:var(--ink);margin-bottom:2px}
+  .who span{font-family:var(--mono);font-size:.8rem;color:var(--ink-faint)}
   .cta{display:flex;gap:14px;flex-wrap:wrap}
-  .btn{
-    font-family:var(--sans);font-weight:500;font-size:.9rem;text-decoration:none;
-    padding:13px 22px;border-radius:2px;transition:all .22s;display:inline-flex;align-items:center;gap:8px
-  }
+  .btn{font-family:var(--sans);font-weight:500;font-size:.9rem;text-decoration:none;padding:13px 22px;border-radius:2px;transition:background .22s,color .22s,border-color .22s,transform .22s;display:inline-flex;align-items:center;gap:8px}
   .btn-solid{background:var(--ink);color:var(--paper)}
   .btn-solid:hover{background:var(--rust);transform:translateY(-2px)}
   .btn-ghost{border:1px solid var(--ink);color:var(--ink)}
   .btn-ghost:hover{border-color:var(--rust);color:var(--rust);transform:translateY(-2px)}
   .btn .arr{transition:transform .22s}
   .btn:hover .arr{transform:translate(3px,-3px)}
-  .spark{
-    position:absolute;right:-10px;top:90px;width:min(40vw,440px);opacity:.5;
-    pointer-events:none;z-index:1
+  /* portada dividida: texto + escena isométrica */
+  .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:40px;align-items:center}
+  .hero-grid h1.display{font-size:clamp(3rem,6.4vw,5.8rem)}
+  .hero-art{margin:0 -28px 0 0;position:relative}
+  .hero-art img{display:block;width:100%;height:auto;filter:drop-shadow(0 18px 24px rgba(16,35,26,.10))}
+  .hero-art figcaption{position:absolute;right:28px;bottom:-6px;font-family:var(--mono);font-size:.68rem;color:var(--ink-faint);letter-spacing:.06em}
+  @media(max-width:900px){
+    header{padding-top:48px}
+    .hero-grid{grid-template-columns:1fr;gap:28px}
+    .hero-art{order:-1;margin:0 auto;max-width:520px;width:100%}
+    .hero-art figcaption{display:none}
   }
-  .spark path{fill:none;stroke:var(--rust);stroke-width:1.4;
-    stroke-dasharray:1600;stroke-dashoffset:1600;animation:draw 2.6s 0.4s ease forwards}
-  .spark .dot{fill:var(--rust);opacity:0;animation:pop .4s 2.6s forwards}
-  @keyframes draw{to{stroke-dashoffset:0}}
-  @keyframes pop{to{opacity:1}}
-  @media(max-width:860px){.spark{display:none}}
+
+  /* cifras clave */
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:58px}
+  .fact{padding:22px 20px 20px 0}
+  .fact + .fact{padding-left:20px;border-left:1px solid var(--line)}
+  .fact b{display:block;font-family:var(--serif);font-weight:500;font-size:clamp(1.7rem,3.4vw,2.3rem);line-height:1.05;letter-spacing:-.01em}
+  .fact b i{font-style:italic;color:var(--rust)}
+  .fact span{display:block;font-size:.84rem;color:var(--ink-soft);margin-top:6px;line-height:1.4}
+  @media(max-width:760px){
+    .facts{grid-template-columns:1fr 1fr}
+    .fact:nth-child(3){padding-left:0;border-left:none}
+    .fact:nth-child(n+3){border-top:1px solid var(--line)}
+  }
 
   /* ── SECTION SHELL ───────────────────────────────────── */
-  section{padding:70px 0;border-top:1px solid var(--line)}
+  section{padding:76px 0;border-top:1px solid var(--line)}
   .sec-head{display:flex;align-items:baseline;gap:18px;margin-bottom:46px;flex-wrap:wrap}
   .sec-num{font-family:var(--mono);font-size:.78rem;color:var(--rust);letter-spacing:.1em}
-  .sec-title{font-family:var(--serif);font-weight:500;font-size:clamp(1.7rem,4vw,2.5rem);letter-spacing:-.01em}
+  .sec-title{font-family:var(--serif);font-weight:500;font-size:clamp(1.7rem,4vw,2.5rem);letter-spacing:-.01em;line-height:1.15}
   .sec-sub{font-size:.95rem;color:var(--ink-faint);margin-left:auto;max-width:340px}
+  @media(max-width:760px){.sec-sub{margin-left:0;flex-basis:100%}}
 
-  /* ── ABOUT (diptych) ─────────────────────────────────── */
-  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);background:var(--paper-2)}
+  /* ── ABOUT ───────────────────────────────────────────── */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);background:var(--paper-2)}
   .about-cell{padding:34px 32px}
   .about-cell:first-child{border-right:1px solid var(--line)}
-  .about-cell h3{font-family:var(--serif);font-size:1.5rem;font-weight:600;margin-bottom:6px}
+  .about-cell h3{font-family:var(--serif);font-size:1.5rem;font-weight:600;margin-bottom:6px;line-height:1.2}
   .about-cell .tag{font-family:var(--mono);font-size:.72rem;color:var(--rust);letter-spacing:.12em;text-transform:uppercase;display:block;margin-bottom:14px}
   .about-cell p{font-size:.96rem;color:var(--ink-soft)}
   .about-prose{margin-top:30px;font-size:1.08rem;color:var(--ink-soft);max-width:760px}
@@ -156,188 +169,302 @@
     .about-cell:first-child{border-right:none;border-bottom:1px solid var(--line)}
   }
 
+  /* ── TRAYECTORIA ─────────────────────────────────────── */
+  .cv-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:56px}
+  @media(max-width:900px){.cv-grid{grid-template-columns:1fr;gap:48px}}
+  .col-h{font-family:var(--mono);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--rust);margin-bottom:22px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+  .tl{list-style:none;position:relative}
+  .tl::before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:1px;background:var(--line)}
+  .job{position:relative;padding-left:32px;padding-bottom:30px}
+  .job:last-child{padding-bottom:0}
+  .job::before{content:"";position:absolute;left:0;top:7px;width:11px;height:11px;border-radius:50%;background:var(--paper);border:1.5px solid var(--rust)}
+  .job.now::before{background:var(--rust);box-shadow:0 0 0 4px color-mix(in srgb,var(--rust) 18%,transparent)}
+  .when{font-family:var(--mono);font-size:.74rem;color:var(--ink-faint);letter-spacing:.04em}
+  .job h3{font-family:var(--serif);font-weight:600;font-size:1.22rem;line-height:1.25;margin:2px 0 1px}
+  .org{font-size:.9rem;color:var(--rust-deep);font-style:italic;margin-bottom:10px}
+  .job ul{list-style:none}
+  .job li{font-size:.93rem;color:var(--ink-soft);padding-left:16px;position:relative;margin-bottom:5px}
+  .job li::before{content:"–";position:absolute;left:0;color:var(--rust)}
+  .side-block + .side-block{margin-top:42px}
+  .edu{margin-bottom:20px}
+  .edu h3{font-family:var(--serif);font-weight:600;font-size:1.12rem;line-height:1.25}
+  .edu p{font-size:.88rem;color:var(--ink-soft)}
+  .certs{list-style:none}
+  .certs li{font-size:.9rem;color:var(--ink-soft);padding:9px 0;border-bottom:1px dotted var(--line);display:flex;justify-content:space-between;gap:14px}
+  .certs li:last-child{border-bottom:none}
+  .certs small{font-family:var(--mono);font-size:.72rem;color:var(--ink-faint);white-space:nowrap;padding-top:2px}
+
   /* ── PROJECTS ────────────────────────────────────────── */
-  .proj-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:26px}
-  .card{
-    background:var(--paper-2);border:1px solid var(--line);border-radius:3px;overflow:hidden;
-    transition:transform .25s, box-shadow .25s;display:flex;flex-direction:column
-  }
+  .proj-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:26px}
+  .card{background:var(--paper-2);border:1px solid var(--line);border-radius:3px;overflow:hidden;transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column}
   .card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
-  /* contenedor de captura: mantiene proporción y muestra placeholder debajo de la imagen */
-  .shot{
-    position:relative;aspect-ratio:16/10;width:100%;
-    border-bottom:1px solid var(--line);overflow:hidden;
-    background:
-      linear-gradient(135deg,rgba(168,71,42,.08),rgba(27,25,21,.04)),
-      repeating-linear-gradient(45deg,transparent 0 11px,rgba(27,25,21,.035) 11px 12px);
-    display:flex;align-items:center;justify-content:center
-  }
-  .shot .ph{font-family:var(--mono);font-size:.72rem;color:var(--ink-faint);text-align:center;padding:18px;white-space:pre-line}
-  .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;background:var(--paper-2)}
+  .shot{position:relative;aspect-ratio:16/10;width:100%;border-bottom:1px solid var(--line);overflow:hidden;background:var(--chart-bg)}
+  .shot img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block}
   .card-body{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
   .card h3{font-family:var(--serif);font-size:1.28rem;font-weight:600;line-height:1.15;margin-bottom:9px}
   .card p{font-size:.9rem;color:var(--ink-soft);margin-bottom:16px;flex:1}
-  .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px}
-  .tag-chip{font-family:var(--mono);font-size:.68rem;color:var(--rust);border:1px solid var(--line);padding:3px 8px;border-radius:2px;letter-spacing:.04em}
-  .card-link{font-family:var(--sans);font-weight:500;font-size:.86rem;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:7px;align-self:flex-start;border-bottom:1.5px solid var(--rust);padding-bottom:2px;transition:gap .2s}
+  .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px;list-style:none}
+  .tag-chip{font-family:var(--mono);font-size:.68rem;color:var(--rust-deep);border:1px solid var(--line);padding:3px 8px;border-radius:2px;letter-spacing:.04em}
+  .card-link{font-weight:500;font-size:.86rem;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:7px;align-self:flex-start;border-bottom:1.5px solid var(--rust);padding-bottom:2px;transition:gap .2s,color .2s}
   .card-link:hover{gap:12px;color:var(--rust)}
+  .card-soon{font-family:var(--mono);font-size:.74rem;color:var(--ink-faint);align-self:flex-start}
 
-  /* ── GALLERY ─────────────────────────────────────────── */
-  .gal{columns:3;column-gap:18px}
-  @media(max-width:860px){.gal{columns:2}}
-  @media(max-width:520px){.gal{columns:1}}
-  .tile{
-    position:relative;width:100%;margin-bottom:18px;border:1px solid var(--line);border-radius:3px;
-    overflow:hidden;break-inside:avoid;
-    background:
-      linear-gradient(160deg,rgba(168,71,42,.07),rgba(27,25,21,.03)),
-      repeating-linear-gradient(0deg,transparent 0 15px,rgba(27,25,21,.03) 15px 16px);
-    display:flex;align-items:center;justify-content:center;
-    transition:transform .2s, box-shadow .2s
-  }
-  .tile:hover{transform:scale(1.015);box-shadow:var(--shadow)}
-  .tile .ph{font-family:var(--mono);font-size:.72rem;color:var(--ink-faint);text-align:center;padding:24px;white-space:pre-line}
-  .tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;background:var(--paper-2);cursor:zoom-in}
-  .tile.t1{aspect-ratio:4/3}.tile.t2{aspect-ratio:1/1}.tile.t3{aspect-ratio:3/4}
+  /* ── GALERÍA: las gráficas se muestran completas ─────── */
+  .gal{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+  @media(max-width:720px){.gal{grid-template-columns:1fr}}
+  .viz{background:var(--chart-bg);border:1px solid var(--line);border-radius:3px;overflow:hidden;transition:box-shadow .2s,transform .2s}
+  .viz:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+  .viz.wide{grid-column:1/-1}
+  .viz button{display:block;width:100%;border:0;background:var(--chart-bg);padding:14px;cursor:zoom-in}
+  .viz img{display:block;width:100%;height:auto}
+  .viz figcaption{background:var(--paper-2);border-top:1px solid var(--line);padding:12px 16px;font-size:.86rem;color:var(--ink-soft);line-height:1.4}
+  .viz figcaption b{color:var(--ink);font-weight:600}
 
   /* lightbox */
-  .lb{position:fixed;inset:0;background:rgba(27,25,21,.92);display:none;align-items:center;justify-content:center;z-index:100;padding:32px;cursor:zoom-out}
-  .lb.open{display:flex}
-  .lb img{max-width:92%;max-height:92%;border:3px solid var(--paper)}
+  dialog.lb{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh;margin:auto}
+  dialog.lb::backdrop{background:rgba(16,35,26,.94)}
+  dialog.lb img{display:block;max-width:94vw;max-height:84vh;width:auto;height:auto;background:var(--chart-bg);border:3px solid var(--paper)}
+  dialog.lb p{color:var(--paper);font-size:.9rem;margin-top:10px;text-align:center}
+  .lb-close{position:fixed;top:16px;right:18px;font-family:var(--mono);font-size:.8rem;background:var(--paper);color:var(--ink);border:0;padding:8px 12px;border-radius:2px;cursor:pointer}
 
   /* ── STACK ───────────────────────────────────────────── */
-  .stack-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+  .stack-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
   .stack-col{background:var(--paper);padding:26px 24px}
-  .stack-col h4{font-family:var(--mono);font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--rust);margin-bottom:16px}
+  .stack-col h3{font-family:var(--mono);font-size:.74rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--rust);margin-bottom:16px}
   .stack-col ul{list-style:none}
   .stack-col li{font-size:.95rem;color:var(--ink-soft);padding:6px 0;border-bottom:1px dotted var(--line)}
   .stack-col li:last-child{border-bottom:none}
 
   /* ── FOOTER ──────────────────────────────────────────── */
-  footer{background:var(--ink);color:var(--paper);padding:66px 0 40px;position:relative;z-index:2}
+  footer{background:var(--foot-bg);color:var(--foot-fg);padding:66px 0 40px;position:relative;z-index:2}
   .foot-grid{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
   .foot-big{font-family:var(--serif);font-weight:500;font-size:clamp(1.8rem,4.5vw,2.8rem);line-height:1.05;letter-spacing:-.01em}
-  .foot-big em{font-style:italic;color:#d98c6f}
+  .foot-big em{font-style:italic;color:var(--foot-accent)}
   .foot-links{display:flex;flex-direction:column;gap:10px}
-  .foot-links a{font-family:var(--mono);font-size:.85rem;color:#cfc6b6;text-decoration:none;transition:color .2s;display:inline-flex;align-items:center;gap:8px}
-  .foot-links a:hover{color:#fff}
-  .foot-base{margin-top:48px;padding-top:22px;border-top:1px solid rgba(242,237,226,.16);font-family:var(--mono);font-size:.72rem;color:#9a9081;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+  .foot-links a{font-family:var(--mono);font-size:.85rem;color:var(--foot-link);text-decoration:none;transition:color .2s;display:inline-flex;align-items:center;gap:10px}
+  .foot-links a:hover{color:var(--foot-fg)}
+  .foot-links svg{width:16px;height:16px;flex:none}
+  .foot-base{margin-top:48px;padding-top:22px;border-top:1px solid color-mix(in srgb,var(--foot-fg) 16%,transparent);font-family:var(--mono);font-size:.72rem;color:var(--foot-dim);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 
-  /* reveal */
-  .rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.7,.3,1),transform .7s cubic-bezier(.2,.7,.3,1)}
-  .rv.in{opacity:1;transform:none}
+  /* reveal: solo si hay JS y el usuario no pidió menos movimiento */
+  .js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.7,.3,1),transform .7s cubic-bezier(.2,.7,.3,1)}
+  .js .rv.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation:none!important;transition:none!important}
+    .js .rv{opacity:1;transform:none}
+  }
+
+  /* impresión: una versión limpia tipo CV */
+  @media print{
+    nav,.hero-art,.cta,#work,#gallery,.lb,.skip{display:none!important}
+    body{background:#fff}
+    section{padding:24px 0;break-inside:avoid-page}
+    header{padding:0 0 10px}
+    h1.display{font-size:2.4rem}
+    footer{background:#fff;color:var(--ink);padding:20px 0}
+    .foot-links a{color:var(--ink)}
+    .js .rv{opacity:1;transform:none}
+  }
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 
-<nav>
+<a class="skip" href="#main" data-es="Saltar al contenido" data-en="Skip to content">Saltar al contenido</a>
+
+<nav aria-label="Principal">
   <div class="wrap nav-in">
-    <div class="brand">FJ <b>Lozada</b></div>
+    <a class="brand" href="#top">FJ <b>Lozada</b></a>
     <div class="nav-links">
       <a href="#about" data-es="Perfil" data-en="About">Perfil</a>
+      <a href="#cv" data-es="Trayectoria" data-en="Experience">Trayectoria</a>
       <a href="#work" data-es="Proyectos" data-en="Projects">Proyectos</a>
       <a href="#gallery" data-es="Visualización" data-en="Visuals">Visualización</a>
       <a href="#contact" data-es="Contacto" data-en="Contact">Contacto</a>
-      <span class="lang-wrap"><button class="lang" id="langBtn">EN</button></span>
     </div>
+    <button class="lang" id="langBtn" type="button" aria-label="Switch to English">EN</button>
   </div>
 </nav>
 
-<header>
+<header id="top">
   <div class="wrap">
-    <svg class="spark" viewBox="0 0 440 200" aria-hidden="true">
-      <path d="M0,160 C40,150 60,120 90,118 C120,116 130,150 160,140 C190,130 200,70 235,72 C270,74 280,40 310,30 C340,20 360,55 390,40 C415,28 430,18 440,12"/>
-      <circle class="dot" cx="440" cy="12" r="4"/>
-    </svg>
-    <div class="kicker" data-es="Economista · Analista de datos · Docente" data-en="Economist · Data analyst · Lecturer">Economista · Analista de datos · Docente</div>
+    <div class="hero-grid">
+    <div class="hero-text">
+    <p class="kicker" data-es="Economista · Analista de datos · Docente" data-en="Economist · Data analyst · Lecturer">Economista · Analista de datos · Docente</p>
     <h1 class="display" data-es="Del campo<br>al <em>modelo</em>." data-en="From the field<br>to the <em>model</em>.">Del campo<br>al <em>modelo</em>.</h1>
     <p class="lede" data-es="Análisis del sector externo, pronóstico macroeconómico y datos que se vuelven decisiones — con rigor de posgrado y los pies en el México real." data-en="External-sector analysis, macroeconomic forecasting, and data turned into decisions — with graduate-level rigor and roots in Mexico's real economy.">Análisis del sector externo, pronóstico macroeconómico y datos que se vuelven decisiones — con rigor de posgrado y los pies en el México real.</p>
-    <div class="who" data-es="Francisco Javier Lozada Archundia&#10;M. en Economía, El Colegio de México · Lic. en Economía, Universidad Autónoma Chapingo · Subdirector de Sector Externo, SHCP" data-en="Francisco Javier Lozada Archundia&#10;M.Sc. Economics, El Colegio de México · B.A. in Economics, Universidad Autónoma Chapingo · Deputy Director, External Sector · SHCP">Francisco Javier Lozada Archundia M. en Economía, El Colegio de México · Lic. en Economía, Universidad Autónoma Chapingo · Subdirector de Sector Externo, SHCP</div>
+    <p class="who">
+      <strong>Francisco Javier Lozada Archundia</strong>
+      <span data-es="Subdirector de Sector Externo, SHCP · M. en Economía, El Colegio de México · Lic. en Economía, Universidad Autónoma Chapingo" data-en="Deputy Director, External Sector, SHCP · M.A. Economics, El Colegio de México · B.A. Economics, Universidad Autónoma Chapingo">Subdirector de Sector Externo, SHCP · M. en Economía, El Colegio de México · Lic. en Economía, Universidad Autónoma Chapingo</span>
+    </p>
     <div class="cta">
-      <!-- EDITAR: confirma el nombre de tu archivo de CV en PDF (súbelo a la raíz del repo) -->
-      <a class="btn btn-solid" href="#work" data-es="Ver proyectos" data-en="See projects">Ver proyectos <span class="arr">↗</span></a>
-      <a class="btn btn-ghost" href="CV_Lozada_Analista_2026.pdf" data-es="Descargar CV" data-en="Download CV">Descargar CV <span class="arr">↗</span></a>
-      <a class="btn btn-ghost" href="https://linkedin.com/in/fjlozarch" target="_blank" rel="noopener">LinkedIn <span class="arr">↗</span></a>
+      <a class="btn btn-solid" href="CV_Lozada_Analista_2026.pdf" download data-es="Descargar CV (PDF) <span class='arr' aria-hidden='true'>↓</span>" data-en="Download CV (PDF) <span class='arr' aria-hidden='true'>↓</span>">Descargar CV (PDF) <span class="arr" aria-hidden="true">↓</span></a>
+      <a class="btn btn-ghost" href="#work" data-es="Ver proyectos <span class='arr' aria-hidden='true'>↗</span>" data-en="See projects <span class='arr' aria-hidden='true'>↗</span>">Ver proyectos <span class="arr" aria-hidden="true">↗</span></a>
+      <a class="btn btn-ghost" href="https://linkedin.com/in/fjlozarch" target="_blank" rel="noopener">LinkedIn <span class="arr" aria-hidden="true">↗</span></a>
+    </div>
+    </div>
+    <figure class="hero-art">
+      <img src="img/escena-comercio.svg" width="680" height="647"
+           alt="Ilustración: torre de análisis con un fan chart, central de abasto, almacén, contenedores y un barco en el puerto, unidos por rutas de transporte"
+           data-alt-en="Illustration: analysis tower with a fan chart, wholesale market, warehouse, containers and a ship at port, linked by transport routes">
+      <figcaption data-es="modelos · precios mayoristas · comercio exterior" data-en="models · wholesale prices · foreign trade">modelos · precios mayoristas · comercio exterior</figcaption>
+    </figure>
+    </div>
+
+    <div class="facts">
+      <div class="fact"><b>5<i>+</i></b><span data-es="años en el sector público federal" data-en="years in Mexico's federal public sector">años en el sector público federal</span></div>
+      <div class="fact"><b>CGPE</b><span data-es="proyecciones de cuenta corriente para el paquete económico" data-en="current-account projections for the federal budget package">proyecciones de cuenta corriente para el paquete económico</span></div>
+      <div class="fact"><b>209</b><span data-es="países en el pipeline de comercio IMTS (FMI · SDMX 3.0)" data-en="countries in the IMTS trade pipeline (IMF · SDMX 3.0)">países en el pipeline de comercio IMTS (FMI · SDMX 3.0)</span></div>
+      <div class="fact"><b>ES <i>·</i> EN <i>·</i> FR</b><span data-es="nativo · B2 · DELF B1" data-en="native · B2 · DELF B1">nativo · B2 · DELF B1</span></div>
     </div>
   </div>
 </header>
 
+<main id="main">
+
 <section id="about">
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="sec-num">01</span>
-      <span class="sec-title" data-es="Dos escuelas, un perfil" data-en="Two schools, one profile">Dos escuelas, un perfil</span>
-      <span class="sec-sub" data-es="La combinación que define cómo trabajo." data-en="The combination that defines how I work.">La combinación que define cómo trabajo.</span>
+      <span class="sec-num" aria-hidden="true">01</span>
+      <h2 class="sec-title" data-es="Dos escuelas, un perfil" data-en="Two schools, one profile">Dos escuelas, un perfil</h2>
+      <p class="sec-sub" data-es="La combinación que define cómo trabajo." data-en="The combination that defines how I work.">La combinación que define cómo trabajo.</p>
     </div>
     <div class="about-grid rv">
       <div class="about-cell">
-        <span class="tag">UACh · El campo</span>
-        <h3 data-es="Economía más allá del escritorio y laptop" data-en="Economics beyond the city">Economía más allá del escritorio y laptop</h3>
-        <p data-es="Economía en un entorno distinto al de las universidades urbanas: comunidad autónoma, orientación práctica y proximidad al sector productivo real desde el primer día." data-en="Economics in a setting unlike urban universities: an autonomous community, practical orientation, and direct proximity to the real productive sector from day one."> Economía en un entorno distinto al de las universidades urbanas: comunidad autónoma, orientación práctica y proximidad al sector productivo real desde el primer día.</p>
+        <span class="tag" data-es="UACh · El campo" data-en="UACh · The field">UACh · El campo</span>
+        <h3 data-es="Economía más allá del escritorio" data-en="Economics beyond the desk">Economía más allá del escritorio</h3>
+        <p data-es="Formación en un entorno distinto al de las universidades urbanas: comunidad autónoma, orientación práctica y cercanía con el sector productivo real desde el primer día." data-en="Trained in a setting unlike urban universities: an autonomous community, a practical orientation, and close contact with the real productive sector from day one.">Formación en un entorno distinto al de las universidades urbanas: comunidad autónoma, orientación práctica y cercanía con el sector productivo real desde el primer día.</p>
       </div>
       <div class="about-cell">
-        <span class="tag">Colmex · El modelo</span>
+        <span class="tag" data-es="Colmex · El modelo" data-en="Colmex · The model">Colmex · El modelo</span>
         <h3 data-es="Rigor analítico" data-en="Analytical rigor">Rigor analítico</h3>
         <p data-es="El motor técnico: econometría aplicada, series de tiempo, teoría macroeconómica y la disciplina de uno de los centros de investigación más exigentes de la región." data-en="The technical engine: applied econometrics, time series, macroeconomic theory, and the discipline of one of the region's most demanding research institutions.">El motor técnico: econometría aplicada, series de tiempo, teoría macroeconómica y la disciplina de uno de los centros de investigación más exigentes de la región.</p>
       </div>
     </div>
-    <p class="about-prose rv" data-es="Hablo dos lenguajes que rara vez conviven: el del dato y el del territorio. En la práctica, eso significa diseñar una metodología de pronóstico por la mañana y explicar sus implicaciones de política a una audiencia no técnica por la tarde. Hoy lidero el análisis del sector externo y las proyecciones de cuenta corriente que alimentan documentos de política económica de alcance nacional." data-en="I speak two languages that rarely coexist: data and territory. In practice, that means designing a forecasting methodology in the morning and explaining its policy implications to a non-technical audience in the afternoon. Today I lead external-sector analysis and current-account projections that feed national economic-policy documents."><strong>Hablo dos lenguajes que rara vez conviven:</strong> el del dato y el del territorio. En la práctica, eso significa diseñar una metodología de pronóstico por la mañana y explicar sus implicaciones de política a una audiencia no técnica por la tarde. Hoy lidero el análisis del sector externo y las proyecciones de cuenta corriente que alimentan documentos de política económica de alcance nacional.</p>
+    <p class="about-prose rv" data-es="<strong>Hablo dos lenguajes que rara vez conviven:</strong> el del dato y el del territorio. En la práctica, eso significa diseñar una metodología de pronóstico por la mañana y explicar sus implicaciones de política a una audiencia no técnica por la tarde. Hoy coordino el análisis del sector externo y las proyecciones de cuenta corriente que alimentan documentos de política económica de alcance nacional." data-en="<strong>I speak two languages that rarely coexist:</strong> data and territory. In practice, that means designing a forecasting methodology in the morning and explaining its policy implications to a non-technical audience in the afternoon. Today I coordinate external-sector analysis and current-account projections that feed national economic-policy documents."><strong>Hablo dos lenguajes que rara vez conviven:</strong> el del dato y el del territorio. En la práctica, eso significa diseñar una metodología de pronóstico por la mañana y explicar sus implicaciones de política a una audiencia no técnica por la tarde. Hoy coordino el análisis del sector externo y las proyecciones de cuenta corriente que alimentan documentos de política económica de alcance nacional.</p>
+  </div>
+</section>
+
+<section id="cv">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="sec-num" aria-hidden="true">02</span>
+      <h2 class="sec-title" data-es="Trayectoria" data-en="Experience">Trayectoria</h2>
+      <p class="sec-sub" data-es="Del mercado agroalimentario a la política macroeconómica." data-en="From agri-food markets to macroeconomic policy.">Del mercado agroalimentario a la política macroeconómica.</p>
+    </div>
+    <div class="cv-grid">
+      <div class="rv">
+        <h3 class="col-h" data-es="Experiencia profesional" data-en="Professional experience">Experiencia profesional</h3>
+        <ol class="tl">
+          <li class="job now">
+            <span class="when" data-es="jul. 2023 — actual" data-en="Jul 2023 — present">jul. 2023 — actual</span>
+            <h3 data-es="Subdirector de Sector Externo" data-en="Deputy Director, External Sector">Subdirector de Sector Externo</h3>
+            <p class="org" data-es="SHCP — Unidad de Planeación Económica de la Hacienda Pública" data-en="Ministry of Finance (SHCP) — Economic Planning Unit">SHCP — Unidad de Planeación Económica de la Hacienda Pública</p>
+            <ul>
+              <li data-es="Coordino las proyecciones de cuenta corriente y el análisis del sector externo para los Criterios Generales de Política Económica (CGPE) y el PPEF." data-en="Coordinate current-account projections and external-sector analysis for the General Economic Policy Criteria (CGPE) and the federal budget proposal (PPEF).">Coordino las proyecciones de cuenta corriente y el análisis del sector externo para los Criterios Generales de Política Económica (CGPE) y el PPEF.</li>
+              <li data-es="Elaboro insumos técnicos para el Consejo de Estabilidad del Sistema Financiero (CESF) y los Pre-Criterios." data-en="Prepare technical inputs for the Financial System Stability Council (CESF) and the Pre-Criteria.">Elaboro insumos técnicos para el Consejo de Estabilidad del Sistema Financiero (CESF) y los Pre-Criterios.</li>
+              <li data-es="Participación en la Data Gaps Initiative del FMI; Secretario de Actas Suplente en el SNIEG." data-en="Participant in the IMF Data Gaps Initiative; alternate recording secretary at SNIEG (national statistical system).">Participación en la Data Gaps Initiative del FMI; Secretario de Actas Suplente en el SNIEG.</li>
+              <li data-es="Evaluador de investigación económica para el Premio Citi y el Premio IMEF." data-en="Reviewer of economic research for the Citi and IMEF awards.">Evaluador de investigación económica para el Premio Citi y el Premio IMEF.</li>
+            </ul>
+          </li>
+          <li class="job">
+            <span class="when" data-es="abr. — jun. 2023" data-en="Apr — Jun 2023">abr. — jun. 2023</span>
+            <h3 data-es="Asesor de la Dirección en Jefe" data-en="Advisor to the Chief Director">Asesor de la Dirección en Jefe</h3>
+            <p class="org" data-es="SENASICA — Secretaría de Agricultura y Desarrollo Rural" data-en="SENASICA — Ministry of Agriculture and Rural Development">SENASICA — Secretaría de Agricultura y Desarrollo Rural</p>
+            <ul>
+              <li data-es="Evaluación de programas públicos del sector agroalimentario con criterios de eficiencia, en coordinación con organismos nacionales e internacionales." data-en="Evaluated agri-food public programs on efficiency criteria, coordinating with national and international bodies.">Evaluación de programas públicos del sector agroalimentario con criterios de eficiencia, en coordinación con organismos nacionales e internacionales.</li>
+            </ul>
+          </li>
+          <li class="job">
+            <span class="when">2019 — 2020</span>
+            <h3 data-es="Analista Senior de Mercados" data-en="Senior Market Analyst">Analista Senior de Mercados</h3>
+            <p class="org" data-es="Secretaría de Agricultura — ASERCA-CIMA" data-en="Ministry of Agriculture — ASERCA-CIMA">Secretaría de Agricultura — ASERCA-CIMA</p>
+            <ul>
+              <li data-es="Modelos econométricos para pronosticar variables comerciales; análisis de precios internacionales con Thomson Reuters Eikon." data-en="Econometric models to forecast trade variables; international price analysis with Thomson Reuters Eikon.">Modelos econométricos para pronosticar variables comerciales; análisis de precios internacionales con Thomson Reuters Eikon.</li>
+              <li data-es="Implementación del Indicador de Acceso Físico y Precios Alimentarios (IAPA, FAO) para México." data-en="Implemented FAO's food access and price indicator (IAPA) for Mexico.">Implementación del Indicador de Acceso Físico y Precios Alimentarios (IAPA, FAO) para México.</li>
+            </ul>
+          </li>
+          <li class="job">
+            <span class="when">2017 — 2018 · 2020 — 2021</span>
+            <h3 data-es="Auxiliar Técnico en Administración de Proyectos" data-en="Technical Assistant, Project Management">Auxiliar Técnico en Administración de Proyectos</h3>
+            <p class="org">Consejería Mexicana S.C.</p>
+            <ul>
+              <li data-es="Evaluación de proyectos de inversión: flujo de efectivo, riesgo bancario y prefactibilidad financiera." data-en="Investment-project appraisal: cash flow, banking risk and financial pre-feasibility.">Evaluación de proyectos de inversión: flujo de efectivo, riesgo bancario y prefactibilidad financiera.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+
+      <div class="rv">
+        <div class="side-block">
+          <h3 class="col-h" data-es="Formación" data-en="Education">Formación</h3>
+          <div class="edu">
+            <span class="when" data-es="may. 2023" data-en="May 2023">may. 2023</span>
+            <h3 data-es="Maestría en Economía" data-en="M.A. in Economics">Maestría en Economía</h3>
+            <p>El Colegio de México</p>
+          </div>
+          <div class="edu">
+            <span class="when" data-es="jul. 2019" data-en="Jul 2019">jul. 2019</span>
+            <h3 data-es="Licenciatura en Economía" data-en="B.A. in Economics">Licenciatura en Economía</h3>
+            <p data-es="Universidad Autónoma Chapingo · titulación por mérito académico · intercambio en Colmex (2018)" data-en="Universidad Autónoma Chapingo · graduated on academic merit · exchange at Colmex (2018)">Universidad Autónoma Chapingo · titulación por mérito académico · intercambio en Colmex (2018)</p>
+          </div>
+        </div>
+        <div class="side-block">
+          <h3 class="col-h" data-es="Certificaciones" data-en="Certifications">Certificaciones</h3>
+          <ul class="certs">
+            <li><span>Macroeconometric Forecasting and Analysis — <abbr title="Fondo Monetario Internacional">FMI</abbr></span><small>2024</small></li>
+            <li><span>IMFx: Macroeconometric Forecasting — FMI / edX</span><small>2024</small></li>
+            <li><span>Code in Place (CS106A) — Stanford University</span><small>2026</small></li>
+            <li><span data-es="Análisis de estados financieros e instrumentos de inversión — Grupo BMV" data-en="Financial statements &amp; investment instruments — Grupo BMV">Análisis de estados financieros e instrumentos de inversión — Grupo BMV</span><small>2020</small></li>
+          </ul>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
 <section id="work">
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="sec-num">02</span>
-      <span class="sec-title" data-es="Proyectos &amp; dashboards" data-en="Projects &amp; dashboards">Proyectos &amp; dashboards</span>
-      <span class="sec-sub" data-es="Datos comerciales y macroeconómicos, hechos navegables." data-en="Trade and macro data, made navigable.">Datos comerciales y macroeconómicos, hechos navegables.</span>
+      <span class="sec-num" aria-hidden="true">03</span>
+      <h2 class="sec-title" data-es="Proyectos &amp; dashboards" data-en="Projects &amp; dashboards">Proyectos &amp; dashboards</h2>
+      <p class="sec-sub" data-es="Datos comerciales y macroeconómicos, hechos navegables." data-en="Trade and macro data, made navigable.">Datos comerciales y macroeconómicos, hechos navegables.</p>
     </div>
     <div class="proj-grid">
 
-      <!-- PROYECTO 1 — imagen: img/census.png -->
       <article class="card rv">
-        <div class="shot">
-          <span class="ph">[ captura del dashboard&#10;img/census.png ]</span>
-          <img src="img/census.png" alt="Dashboard comercio México–EE. UU." loading="lazy" onerror="this.remove()">
-        </div>
+        <div class="shot"><img src="img/census.png" width="1688" height="710" alt="Captura del dashboard de comercio México–EE. UU." data-alt-en="Screenshot of the Mexico–U.S. trade dashboard" loading="lazy"></div>
         <div class="card-body">
           <h3 data-es="Comercio México–EE. UU." data-en="Mexico–U.S. trade">Comercio México–EE. UU.</h3>
           <p data-es="Dashboard interactivo que clasifica las importaciones de EE. UU. desde México por categoría TMEC/arancelaria, confirmando a México como su principal proveedor." data-en="Interactive dashboard classifying U.S. imports from Mexico by USMCA/tariff category, confirming Mexico as the top supplier.">Dashboard interactivo que clasifica las importaciones de EE. UU. desde México por categoría TMEC/arancelaria, confirmando a México como su principal proveedor.</p>
-          <div class="tags"><span class="tag-chip">R</span><span class="tag-chip">Census API</span><span class="tag-chip">Plotly</span></div>
-          <!-- EDITAR: pega aquí la URL del dashboard -->
-          <a class="card-link" href="#" target="_blank" rel="noopener" data-es="Ver dashboard →" data-en="Open dashboard →">Ver dashboard →</a>
+          <ul class="tags"><li class="tag-chip">R</li><li class="tag-chip">Census API</li><li class="tag-chip">Plotly</li></ul>
+          <!-- EDITAR: cuando tengas la URL pública, cambia este <span> por:
+               <a class="card-link" href="URL" target="_blank" rel="noopener">Ver dashboard →</a> -->
+          <span class="card-soon" data-es="Enlace próximamente" data-en="Link coming soon">Enlace próximamente</span>
         </div>
       </article>
 
-      <!-- PROYECTO 2 — imagen: img/sniim.png -->
       <article class="card rv">
-        <div class="shot">
-          <span class="ph">[ captura del dashboard&#10;img/sniim.png ]</span>
-          <img src="img/sniim.png" alt="Sistema de alerta de precios mayoristas" loading="lazy" onerror="this.remove()">
-        </div>
+        <div class="shot"><img src="img/sniim.png" width="2520" height="2520" alt="Captura del sistema de alerta de precios mayoristas" data-alt-en="Screenshot of the wholesale-price alert system" loading="lazy"></div>
         <div class="card-body">
           <h3 data-es="Alerta de precios mayoristas" data-en="Wholesale-price alerts">Alerta de precios mayoristas</h3>
-          <p data-es="Sistema de alerta temprana de anomalías de precios (metodología IAPA-FAO + ponderación INEGI sobre datos SNIIM) para el monitoreo de inflación de la canasta básica." data-en="Early-warning system for price anomalies (FAO-IAPA methodology + INEGI weighting over SNIIM data) for monitoring basic-basket inflation.">Sistema de alerta temprana de anomalías de precios (metodología IAPA-FAO + ponderación INEGI sobre datos SNIIM) para el monitoreo de inflación de la canasta básica.</p>
-          <div class="tags"><span class="tag-chip">R</span><span class="tag-chip">IAPA</span><span class="tag-chip">SNIIM</span></div>
-          <a class="card-link" href="#" target="_blank" rel="noopener" data-es="Ver detalle →" data-en="See details →">Ver detalle →</a>
+          <p data-es="Sistema de alerta temprana de anomalías de precios (metodología IAPA-FAO + ponderación INEGI sobre datos SNIIM) para monitorear la inflación de la canasta básica." data-en="Early-warning system for price anomalies (FAO-IAPA methodology + INEGI weighting over SNIIM data) for monitoring basic-basket inflation.">Sistema de alerta temprana de anomalías de precios (metodología IAPA-FAO + ponderación INEGI sobre datos SNIIM) para monitorear la inflación de la canasta básica.</p>
+          <ul class="tags"><li class="tag-chip">R</li><li class="tag-chip">IAPA</li><li class="tag-chip">SNIIM</li></ul>
+          <!-- EDITAR: igual que arriba, cuando haya URL pública -->
+          <span class="card-soon" data-es="Enlace próximamente" data-en="Link coming soon">Enlace próximamente</span>
         </div>
       </article>
 
-      <!-- PROYECTO 3 — imagen: img/comtrade.png -->
       <article class="card rv">
-        <div class="shot">
-          <span class="ph">[ captura del dashboard&#10;img/comtrade.png ]</span>
-          <img src="img/comtrade.png" alt="Pipeline de concordancia HS a SCIAN" loading="lazy" onerror="this.remove()">
-        </div>
+        <div class="shot"><img src="img/comtrade.png" width="2494" height="1322" alt="Tabla de cotejo UN Comtrade vs. Census" data-alt-en="UN Comtrade vs. Census reconciliation table" loading="lazy"></div>
         <div class="card-body">
           <h3 data-es="Concordancia HS → SCIAN" data-en="HS → SCIAN concordance">Concordancia HS → SCIAN</h3>
           <p data-es="Pipeline de clasificación continua del comercio exterior con tablas de correspondencia ponderada que resuelven los cambios de versión del Sistema Armonizado en series largas." data-en="A continuous trade-classification pipeline with weighted correspondence tables that resolve Harmonized System version changes across long series.">Pipeline de clasificación continua del comercio exterior con tablas de correspondencia ponderada que resuelven los cambios de versión del Sistema Armonizado en series largas.</p>
-          <div class="tags"><span class="tag-chip">R</span><span class="tag-chip">UN Comtrade</span><span class="tag-chip">SDMX</span></div>
-          <a class="card-link" href="https://flozada97.github.io/Cotejo-UN-Comtrade-Census/" target="_blank" rel="noopener" data-es="Ver repositorio →" data-en="View repo →">Ver repositorio →</a>
+          <ul class="tags"><li class="tag-chip">R</li><li class="tag-chip">UN Comtrade</li><li class="tag-chip">SDMX</li></ul>
+          <a class="card-link" href="https://flozada97.github.io/Cotejo-UN-Comtrade-Census/" target="_blank" rel="noopener" data-es="Ver proyecto →" data-en="View project →">Ver proyecto →</a>
         </div>
       </article>
-
-      <!-- Para añadir más proyectos, copia un bloque <article class="card rv">…</article> y usa una nueva imagen img/nombre.png -->
 
     </div>
   </div>
@@ -346,37 +473,43 @@
 <section id="gallery">
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="sec-num">03</span>
-      <span class="sec-title" data-es="Visualizaciones" data-en="Visualizations">Visualizaciones</span>
-      <span class="sec-sub" data-es="Salidas estáticas en ggplot2 — calidad editorial." data-en="Static ggplot2 outputs — editorial quality.">Salidas estáticas en ggplot2 — calidad editorial.</span>
+      <span class="sec-num" aria-hidden="true">04</span>
+      <h2 class="sec-title" data-es="Visualizaciones" data-en="Visualizations">Visualizaciones</h2>
+      <p class="sec-sub" data-es="Gráficas de calidad editorial en R y Python. Haz clic para ampliar." data-en="Editorial-quality charts in R and Python. Click to enlarge.">Gráficas de calidad editorial en R y Python. Haz clic para ampliar.</p>
     </div>
     <div class="gal">
-
-      <div class="tile t1">
-        <span class="ph">[ fan chart — expectativas de inflación&#10;img/fanchart.png ]</span>
-        <img src="img/fanchart.png" alt="Fan chart — expectativas de inflación" loading="lazy" onerror="this.remove()">
-      </div>
-      <div class="tile t3">
-        <span class="ph">[ ridgeline — encuesta Citibanamex&#10;img/ridgeline.png ]</span>
-        <img src="img/ridgeline.png" alt="Ridgeline — encuesta Citibanamex" loading="lazy" onerror="this.remove()">
-      </div>
-      <div class="tile t2">
-        <span class="ph">[ balanza comercial sectorial&#10;img/balanza.png ]</span>
-        <img src="img/balanza.png" alt="Balanza comercial sectorial" loading="lazy" onerror="this.remove()">
-      </div>
-      <div class="tile t2">
-        <span class="ph">[ densidad KDE — PIB esperado&#10;img/kde.png ]</span>
-        <img src="img/kde.png" alt="Densidad KDE — PIB esperado" loading="lazy" onerror="this.remove()">
-      </div>
-      <div class="tile t1">
-        <span class="ph">[ anomalías SST / El Niño&#10;img/sst.png ]</span>
-        <img src="img/sst.png" alt="Anomalías SST / El Niño" loading="lazy" onerror="this.remove()">
-      </div>
-      <div class="tile t3">
-        <span class="ph">[ matriz insumo-producto&#10;img/mip.png ]</span>
-        <img src="img/mip.png" alt="Matriz insumo-producto" loading="lazy" onerror="this.remove()">
-      </div>
-
+      <figure class="viz wide rv">
+        <button type="button"><img src="img/G3_proximo_12m.png" width="1775" height="745" loading="lazy" alt="Evolución de la mediana y abanico de expectativas de inflación a 12 meses, 2020–2026" data-alt-en="Median and fan of 12-month inflation expectations, 2020–2026"></button>
+        <figcaption data-es="<b>Consenso de inflación a 12 meses.</b> Mediana y abanico de percentiles, Encuesta Citi 2020–2026." data-en="<b>12-month inflation consensus.</b> Median and percentile fan, Citi survey 2020–2026."><b>Consenso de inflación a 12 meses.</b> Mediana y abanico de percentiles, Encuesta Citi 2020–2026.</figcaption>
+      </figure>
+      <figure class="viz rv">
+        <button type="button"><img src="img/fanchart.png" width="1899" height="688" loading="lazy" alt="Fan chart de expectativas de inflación" data-alt-en="Inflation-expectations fan chart"></button>
+        <figcaption data-es="<b>Fan chart.</b> Expectativas de inflación." data-en="<b>Fan chart.</b> Inflation expectations."><b>Fan chart.</b> Expectativas de inflación.</figcaption>
+      </figure>
+      <figure class="viz rv">
+        <button type="button"><img src="img/kde.png" width="1788" height="689" loading="lazy" alt="Densidades KDE del crecimiento esperado del PIB" data-alt-en="KDE densities of expected GDP growth"></button>
+        <figcaption data-es="<b>Densidad KDE.</b> Crecimiento esperado del PIB." data-en="<b>KDE density.</b> Expected GDP growth."><b>Densidad KDE.</b> Crecimiento esperado del PIB.</figcaption>
+      </figure>
+      <figure class="viz rv">
+        <button type="button"><img src="img/ridgeline.png" width="1921" height="847" loading="lazy" alt="Ridgeline de la distribución de pronósticos por mes de la encuesta" data-alt-en="Ridgeline of forecast distributions by survey month"></button>
+        <figcaption data-es="<b>Ridgeline.</b> Distribución de pronósticos por levantamiento." data-en="<b>Ridgeline.</b> Forecast distribution by survey round."><b>Ridgeline.</b> Distribución de pronósticos por levantamiento.</figcaption>
+      </figure>
+      <figure class="viz rv">
+        <button type="button"><img src="img/balanza.png" width="1200" height="600" loading="lazy" alt="Balanza comercial por sector" data-alt-en="Trade balance by sector"></button>
+        <figcaption data-es="<b>Balanza comercial sectorial.</b>" data-en="<b>Sectoral trade balance.</b>"><b>Balanza comercial sectorial.</b></figcaption>
+      </figure>
+      <figure class="viz rv">
+        <button type="button"><img src="img/sst.png" width="826" height="590" loading="lazy" alt="Anomalías de temperatura superficial del mar asociadas a El Niño" data-alt-en="Sea-surface temperature anomalies linked to El Niño"></button>
+        <figcaption data-es="<b>Anomalías SST.</b> Seguimiento de El Niño." data-en="<b>SST anomalies.</b> Tracking El Niño."><b>Anomalías SST.</b> Seguimiento de El Niño.</figcaption>
+      </figure>
+      <figure class="viz rv">
+        <button type="button"><img src="img/grafico_barras_sequia_PEUM.png" width="2480" height="1771" loading="lazy" alt="Barras de inflación anual coloreadas por porcentaje del territorio en sequía grave, 2022–2026" data-alt-en="Annual inflation bars colored by share of territory in severe drought, 2022–2026"></button>
+        <figcaption data-es="<b>Inflación y sequía.</b> Barras coloreadas por % del territorio en sequía grave (D3+D4)." data-en="<b>Inflation and drought.</b> Bars colored by % of territory in severe drought (D3+D4)."><b>Inflación y sequía.</b> Barras coloreadas por % del territorio en sequía grave (D3+D4).</figcaption>
+      </figure>
+      <figure class="viz wide rv">
+        <button type="button"><img src="img/mip.png" width="1536" height="754" loading="lazy" alt="Visualización de la matriz insumo-producto" data-alt-en="Input-output matrix visualization"></button>
+        <figcaption data-es="<b>Matriz insumo-producto.</b>" data-en="<b>Input-output matrix.</b>"><b>Matriz insumo-producto.</b></figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -384,82 +517,118 @@
 <section id="stack">
   <div class="wrap">
     <div class="sec-head rv">
-      <span class="sec-num">04</span>
-      <span class="sec-title" data-es="Herramientas" data-en="Toolkit">Herramientas</span>
-      <span class="sec-sub" data-es="Lo que uso para ir del dato crudo a la decisión." data-en="What I use to go from raw data to decision.">Lo que uso para ir del dato crudo a la decisión.</span>
+      <span class="sec-num" aria-hidden="true">05</span>
+      <h2 class="sec-title" data-es="Herramientas" data-en="Toolkit">Herramientas</h2>
+      <p class="sec-sub" data-es="Lo que uso para ir del dato crudo a la decisión." data-en="What I use to go from raw data to decision.">Lo que uso para ir del dato crudo a la decisión.</p>
     </div>
     <div class="stack-grid rv">
       <div class="stack-col">
-        <h4 data-es="Lenguajes" data-en="Languages">Lenguajes</h4>
-        <ul><li>R / tidyverse</li><li>Python</li><li>Stata</li><li>SQL · Macros Excel</li></ul>
+        <h3 data-es="Lenguajes" data-en="Languages">Lenguajes</h3>
+        <ul><li>R / tidyverse</li><li>Python</li><li>Stata · EViews · SAS</li><li data-es="SQL · macros de Excel" data-en="SQL · Excel macros">SQL · macros de Excel</li></ul>
       </div>
       <div class="stack-col">
-        <h4 data-es="Econometría" data-en="Econometrics">Econometría</h4>
+        <h3 data-es="Econometría" data-en="Econometrics">Econometría</h3>
         <ul><li data-es="Series de tiempo" data-en="Time series">Series de tiempo</li><li>VARX · ARIMA</li><li data-es="Cointegración · ECM" data-en="Cointegration · ECM">Cointegración · ECM</li><li>Monte Carlo</li></ul>
       </div>
       <div class="stack-col">
-        <h4 data-es="Datos &amp; APIs" data-en="Data &amp; APIs">Datos &amp; APIs</h4>
+        <h3 data-es="Datos &amp; APIs" data-en="Data &amp; APIs">Datos &amp; APIs</h3>
         <ul><li>UN Comtrade · WITS</li><li>U.S. Census</li><li>IMF SDMX 3.0</li><li>BIE-INEGI · Banxico</li></ul>
       </div>
       <div class="stack-col">
-        <h4 data-es="Visualización" data-en="Visualization">Visualización</h4>
-        <ul><li>ggplot2</li><li>Plotly · dashboards</li><li>RMarkdown</li><li>GitHub Pages</li></ul>
+        <h3 data-es="Visualización" data-en="Visualization">Visualización</h3>
+        <ul><li>ggplot2 · matplotlib</li><li>Plotly · dashboards</li><li>RMarkdown</li><li>GitHub Pages</li></ul>
       </div>
     </div>
   </div>
 </section>
 
+</main>
+
 <footer id="contact">
   <div class="wrap">
     <div class="foot-grid">
-      <div class="foot-big" data-es="¿Hablamos de <em>datos</em>,<br>docencia o análisis?" data-en="Let's talk <em>data</em>,<br>teaching or analysis.">¿Hablamos de <em>datos</em>,<br>docencia o análisis?</div>
+      <h2 class="foot-big" data-es="¿Hablamos de <em>datos</em>,<br>docencia o análisis?" data-en="Let's talk <em>data</em>,<br>teaching or analysis.">¿Hablamos de <em>datos</em>,<br>docencia o análisis?</h2>
       <div class="foot-links">
-        <a href="mailto:flozadaarchundia@gmail.com">✉ flozadaarchundia@gmail.com</a>
-        <a href="https://linkedin.com/in/fjlozarch" target="_blank" rel="noopener">in/ linkedin.com/in/fjlozarch</a>
-        <!-- EDITAR: confirma tu usuario real de GitHub -->
-        <a href="https://github.com/flozada97" target="_blank" rel="noopener">⌨ github.com/flozada97</a>
+        <a href="mailto:flozadaarchundia@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 6 9 7 9-7"/></svg>flozadaarchundia@gmail.com</a>
+        <a href="https://linkedin.com/in/fjlozarch" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg>linkedin.com/in/fjlozarch</a>
+        <a href="https://github.com/flozada97" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>github.com/flozada97</a>
       </div>
     </div>
     <div class="foot-base">
-      <span>© <span id="yr"></span> Francisco J. Lozada Archundia</span>
+      <span>© <span id="yr">2026</span> Francisco J. Lozada Archundia</span>
       <span data-es="Hecho con R, café y GitHub Pages." data-en="Built with R, coffee &amp; GitHub Pages.">Hecho con R, café y GitHub Pages.</span>
     </div>
   </div>
 </footer>
 
-<div class="lb" id="lb"><img id="lbImg" src="" alt=""></div>
+<dialog class="lb" id="lb" aria-label="Imagen ampliada">
+  <button class="lb-close" type="button" id="lbClose" data-es="Cerrar ✕" data-en="Close ✕">Cerrar ✕</button>
+  <img id="lbImg" src="" alt="">
+  <p id="lbCap"></p>
+</dialog>
 
 <script>
   document.getElementById('yr').textContent = new Date().getFullYear();
 
-  // ── toggle de idioma ──────────────────────────────
-  let lang = 'es';
+  // ── idioma: recuerda la elección y acepta ?lang=en ──────────────
+  const META = {
+    es:{title:'Francisco J. Lozada Archundia — Economista · Analista de datos',
+        desc:'Economista (Colmex · UACh), Subdirector de Sector Externo en SHCP. Pronóstico macroeconómico, cuenta corriente y análisis de datos con R y Python.',
+        btn:'EN', aria:'Switch to English'},
+    en:{title:'Francisco J. Lozada Archundia — Economist · Data analyst',
+        desc:'Economist (Colmex · UACh), Deputy Director for the External Sector at Mexico\'s Ministry of Finance. Macro forecasting, current account and data analysis in R and Python.',
+        btn:'ES', aria:'Cambiar a español'}
+  };
   const btn = document.getElementById('langBtn');
-  function applyLang(){
+  const imgs = [...document.querySelectorAll('img[data-alt-en]')];
+  imgs.forEach(i => i.dataset.altEs = i.alt);
+  function applyLang(lang){
     document.documentElement.lang = lang;
     document.querySelectorAll('[data-es]').forEach(el=>{
-      const val = lang==='es' ? el.getAttribute('data-es') : el.getAttribute('data-en');
-      if(val!==null) el.innerHTML = val;
+      const v = el.getAttribute('data-' + lang);
+      if (v !== null) el.innerHTML = v;
     });
-    btn.textContent = lang==='es' ? 'EN' : 'ES';
+    imgs.forEach(i => i.alt = lang === 'en' ? i.dataset.altEn : i.dataset.altEs);
+    document.title = META[lang].title;
+    document.querySelector('meta[name=description]').content = META[lang].desc;
+    btn.textContent = META[lang].btn;
+    btn.setAttribute('aria-label', META[lang].aria);
+    try { localStorage.setItem('lang', lang); } catch(e){}
   }
-  btn.addEventListener('click',()=>{lang = lang==='es'?'en':'es'; applyLang();});
+  let lang = new URLSearchParams(location.search).get('lang');
+  if (!lang) { try { lang = localStorage.getItem('lang'); } catch(e){} }
+  if (lang !== 'en') lang = 'es';
+  if (lang === 'en') applyLang('en');
+  btn.addEventListener('click', ()=>{ lang = lang === 'es' ? 'en' : 'es'; applyLang(lang); });
 
-  // ── reveal on scroll ──────────────────────────────
-  const io = new IntersectionObserver((entries)=>{
-    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
-  },{threshold:.14});
-  document.querySelectorAll('.rv').forEach((el,i)=>{
-    el.style.transitionDelay = (i%3)*0.08 + 's';
-    io.observe(el);
-  });
+  // ── aparición al hacer scroll ──────────────────────────────────
+  const io = new IntersectionObserver(es=>{
+    es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  },{threshold:.08, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.rv').forEach((el,i)=>{ el.style.transitionDelay=(i%3)*0.07+'s'; io.observe(el); });
 
-  // ── lightbox: solo imágenes que cargaron en la galería ──
-  const lb = document.getElementById('lb'), lbImg = document.getElementById('lbImg');
-  document.querySelectorAll('.gal .tile img').forEach(img=>{
-    img.addEventListener('click',()=>{ lbImg.src = img.src; lbImg.alt = img.alt; lb.classList.add('open'); });
+  // ── sección activa en el menú ──────────────────────────────────
+  const links = [...document.querySelectorAll('.nav-links a')];
+  const spy = new IntersectionObserver(es=>{
+    es.forEach(e=>{ if(e.isIntersecting){
+      links.forEach(a=>a.classList.toggle('active', a.getAttribute('href') === '#'+e.target.id));
+    }});
+  },{rootMargin:'-45% 0px -50% 0px'});
+  document.querySelectorAll('header[id], section[id], footer[id]').forEach(s=>spy.observe(s));
+
+  // ── lightbox accesible (Esc cierra, foco vuelve al botón) ──────
+  const lb = document.getElementById('lb'), lbImg = document.getElementById('lbImg'), lbCap = document.getElementById('lbCap');
+  document.querySelectorAll('.viz button').forEach(b=>{
+    b.addEventListener('click', ()=>{
+      const img = b.querySelector('img');
+      lbImg.src = img.src; lbImg.alt = img.alt;
+      lbCap.innerHTML = b.closest('figure').querySelector('figcaption').innerHTML;
+      lb.showModal();
+    });
   });
-  lb.addEventListener('click',()=>lb.classList.remove('open'));
+  document.getElementById('lbClose').addEventListener('click', ()=>lb.close());
+  lb.addEventListener('click', e=>{ if(e.target === lb || e.target === lbImg) lb.close(); });
+
 </script>
 </body>
 </html>
